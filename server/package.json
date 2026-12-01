@@ -1,0 +1,7 @@
+{
+  "name": "fieldnotes-file-server",
+  "private": true,
+  "dependencies": {
+    "sirv": "3.0.2"
+  }
+}

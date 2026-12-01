@@ -1,0 +1,10 @@
+components:
+  - name: web
+    role: web
+    platform: nodejs
+    platformVersion: "24"
+    build: npm ci --omit=dev && npm run build && mkdir -p "$DESTINATION_DIR" && cp -R build server "$DESTINATION_DIR" && npm ci --omit=dev --prefix "$DESTINATION_DIR/server"
+    run:
+      start: node server/index.cjs
+      port: 8080
+      healthCheckPath: /health
