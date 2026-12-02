@@ -2,8 +2,6 @@
 
 A standalone docs site and changelog for a project or team. Authors edit Markdown in the repository; Docusaurus publishes versioned HTML and a browser-side search index. No database, backend, hosted search, or runtime credentials required.
 
-[View the hosted demo](https://fieldnotes-docs-starter-b12bc896.app.westus2.builderapps.dev/).
-
 ## Get the source and run locally
 
 Install [Node.js 24 with npm](https://nodejs.org/en/download) and [Git](https://git-scm.com/downloads). For your own version, fork this repo and clone your fork instead of the URL below.
